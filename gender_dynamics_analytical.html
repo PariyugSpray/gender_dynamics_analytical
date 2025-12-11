@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gender Dynamics: An Analytical View</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Custom CSS to define the slide environment and key colors */
+        :root {
+            --color-primary: #0f172a; /* Navy Blue */
+            --color-accent: #14b8a6;  /* Teal */
+            --color-background: #f8fafc; /* White/Off-White */
+            --color-text: #334155; /* Slate */
+        }
+
+        body {
+            background-color: var(--color-primary);
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            padding: 20px 0;
+            min-height: 100vh;
+            place-items: center;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .slide-container {
+            background-color: var(--color-background);
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            height: 720px;
+            width: 1280px;
+            overflow: hidden;
+            position: relative;
+            padding: 4rem; /* 64px */
+            display: flex;
+            flex-direction: column;
+            color: var(--color-text);
+        }
+
+        /* Typography */
+        h1, h2 { font-weight: 800; color: var(--color-primary); }
+        h1 { font-size: 4.5rem; line-height: 1.1; }
+        h2 { font-size: 3rem; margin-bottom: 2rem; }
+        h3 { font-weight: 700; font-size: 1.75rem; color: var(--color-primary); }
+
+        .slide-header {
+            border-bottom: 3px solid var(--color-accent);
+            padding-bottom: 1rem;
+            margin-bottom: 2.5rem;
+            width: 100%;
+        }
+
+        /* General Content Area */
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+        }
+
+        /* Accent Color Classes */
+        .accent-text { color: var(--color-accent); }
+        .accent-bg { background-color: var(--color-accent); }
+        .accent-border { border-color: var(--color-accent); }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title - Analytical Focus -->
+<div class="slide-container flex items-center justify-center text-center">
+    <div class="max-w-4xl">
+        <h1 class="text-7xl">
+            <span class="text-slate-400 font-normal">Analyzing </span>
+            <span class="accent-text">Gender Dynamics</span>
+        </h1>
+        <p class="mt-6 text-2xl text-slate-500 font-light">
+            An exploration of systemic inequalities and the path to equitable systems.
+        </p>
+        <div class="h-1 w-20 bg-slate-200 mt-10 mx-auto rounded"></div>
+    </div>
+</div>
+
+<!-- Slide 2: Introduction - The Systemic View -->
+<div class="slide-container">
+    <div class="slide-header">
+        <h2 class="text-4xl font-extrabold">1. The Systemic View</h2>
+    </div>
+    <div class="content-area grid grid-cols-3 gap-10">
+        <div class="col-span-2">
+            <p class="text-xl leading-relaxed">
+                Gender dynamics are not random interactions, but outcomes of **gendered social structures**. These systems—Patriarchy, Cisnormativity, and traditional Gender Roles—actively shape opportunities, power, and privilege.
+            </p>
+            <ul class="mt-8 space-y-4 text-lg">
+                <li class="flex items-start">
+                    <span class="text-xl accent-text mr-3"><i class="fas fa-microscope"></i></span>
+                    <span><strong class="font-semibold">Gender Roles:</strong> Societal scripts assigning behaviors based on gender, restricting individual choice.</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-xl accent-text mr-3"><i class="fas fa-sitemap"></i></span>
+                    <span><strong class="font-semibold">Patriarchy:</strong> An institutionalized system where male-aligned identity holds primary structural power.</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-xl accent-text mr-3"><i class="fas fa-puzzle-piece"></i></span>
+                    <span><strong class="font-semibold">Intersectionality:</strong> Recognition that gender never operates in isolation, but overlaps with race, class, and sexuality.</span>
+                </li>
+            </ul>
+        </div>
+        <div class="col-span-1 flex flex-col justify-center items-center">
+             <i class="fas fa-project-diagram text-9xl accent-text opacity-75"></i>
+             <p class="text-center mt-4 text-base italic text-slate-500">The structure dictates the flow.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Data Point - Economic Gap (Large Numbers) -->
+<div class="slide-container">
+    <div class="slide-header">
+        <h2 class="text-4xl font-extrabold">2. The Economic Disparity</h2>
+    </div>
+    <div class="content-area grid grid-cols-2 gap-10">
+        <div class="flex flex-col justify-center">
+            <p class="text-2xl font-light text-slate-500 mb-6">
+                The global gender gap in economic participation remains one of the clearest metrics of inequality.
+            </p>
+            <div class="mt-4 p-6 bg-slate-100 rounded-xl shadow-lg border border-slate-200">
+                <p class="text-4xl font-bold accent-text">The Wage Gap</p>
+                <p class="text-lg mt-2 text-slate-600">
+                    On average, women worldwide earn **63% of what men earn** for the same work.
+                </p>
+            </div>
+            <div class="mt-6 p-6 bg-slate-100 rounded-xl shadow-lg border border-slate-200">
+                <p class="text-4xl font-bold accent-text">The Glass Ceiling</p>
+                <p class="text-lg mt-2 text-slate-600">
+                    Women hold only **28% of management positions** globally (ILO).
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <!-- Stat Card 1 -->
+            <div class="p-8 rounded-xl bg-white shadow-xl border-t-4 border-slate-300 flex flex-col justify-center items-center">
+                <p class="text-6xl font-extrabold accent-text">82%</p>
+                <p class="text-sm font-semibold text-slate-600 uppercase mt-2">Unpaid Care Labor</p>
+            </div>
+            <!-- Stat Card 2 -->
+            <div class="p-8 rounded-xl bg-white shadow-xl border-t-4 border-slate-300 flex flex-col justify-center items-center">
+                <p class="text-6xl font-extrabold accent-text">43%</p>
+                <p class="text-sm font-semibold text-slate-600 uppercase mt-2">Female Land Ownership</p>
+            </div>
+            <!-- Stat Card 3 -->
+            <div class="col-span-2 p-8 rounded-xl accent-bg shadow-xl text-white flex flex-col justify-center items-center">
+                <p class="text-7xl font-extrabold">131 YRS</p>
+                <p class="text-sm font-semibold uppercase mt-2 opacity-80">Time until global parity (WEF)</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: The Unseen Load - Analytical Model -->
+<div class="slide-container">
+    <div class="slide-header">
+        <h2 class="text-4xl font-extrabold">3. The Unseen Load (The Double Burden)</h2>
+    </div>
+    <div class="content-area grid grid-cols-2 gap-10 items-center">
+        <div class="space-y-6">
+            <div class="p-6 rounded-lg bg-red-50 border border-red-200">
+                <h3 class="text-red-700">Output 1: Financial Labor</h3>
+                <p class="text-lg text-slate-700 mt-2">Paid work and income generation, quantifiable through salary.</p>
+                <span class="text-xs text-red-500 font-mono">MEASURABLE / VALUED</span>
+            </div>
+
+            <div class="p-6 rounded-lg bg-blue-50 border border-blue-200">
+                <h3 class="text-blue-700">Output 2: Domestic Labor (The "Second Shift")</h3>
+                <p class="text-lg text-slate-700 mt-2">Unpaid, mandatory tasks: cooking, cleaning, maintenance. High time commitment.</p>
+                 <span class="text-xs text-blue-500 font-mono">UNPAID / REQUIRED</span>
+            </div>
+
+            <div class="p-6 rounded-lg accent-bg border border-teal-500 text-white">
+                <h3 class="text-white">Output 3: Emotional Labor (The "Third Shift")</h3>
+                <p class="text-lg text-teal-100 mt-2">The mental load: planning, organizing social lives, managing conflict, remembering dates. Zero visibility.</p>
+                 <span class="text-xs text-teal-100 font-mono">INVISIBLE / EXHAUSTIVE</span>
+            </div>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="w-2/3 p-8 rounded-full border-8 border-slate-200 flex items-center justify-center h-80 bg-white shadow-xl">
+                <p class="text-2xl text-center font-bold text-slate-700">
+                    The total burden results in higher stress and lower career mobility.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Solution Framework - Actionable Steps -->
+<div class="slide-container">
+    <div class="slide-header">
+        <h2 class="text-4xl font-extrabold">4. The Path to Equity</h2>
+    </div>
+    <div class="content-area grid grid-cols-4 gap-6">
+
+        <div class="p-5 rounded-xl border-t-4 border-slate-200 shadow-md">
+            <i class="fas fa-handshake-angle text-4xl accent-text mb-3"></i>
+            <h3 class="text-lg font-bold">Structural Policy</h3>
+            <p class="text-sm text-slate-500 mt-1">Implement mandatory, equal parental leave and pay transparency laws.</p>
+        </div>
+
+        <div class="p-5 rounded-xl border-t-4 border-slate-200 shadow-md">
+            <i class="fas fa-users-viewfinder text-4xl accent-text mb-3"></i>
+            <h3 class="text-lg font-bold">De-Biased Hiring</h3>
+            <p class="text-sm text-slate-500 mt-1">Utilize blind reviews and objective metrics to disrupt gendered career paths.</p>
+        </div>
+
+        <div class="p-5 rounded-xl border-t-4 border-slate-200 shadow-md">
+            <i class="fas fa-comment-dots text-4xl accent-text mb-3"></i>
+            <h3 class="text-lg font-bold">Normalize Men's Care</h3>
+            <p class="text-sm text-slate-500 mt-1">Challenge "hegemonic masculinity" by promoting male participation in care roles.</p>
+        </div>
+
+        <div class="p-5 rounded-xl border-t-4 border-slate-200 shadow-md">
+            <i class="fas fa-magnifying-glass-chart text-4xl accent-text mb-3"></i>
+            <h3 class="text-lg font-bold">Data & Accountability</h3>
+            <p class="text-sm text-slate-500 mt-1">Track and publish intersectional data on pay, promotion, and retention.</p>
+        </div>
+
+        <div class="col-span-4 mt-8 p-6 bg-slate-100 rounded-xl border border-slate-200">
+            <p class="text-xl text-slate-700 font-semibold">
+                Action requires not just promoting women, but actively dismantling the structures that privilege men.
+            </p>
+        </div>
+    </div>
+</div>
+
+
+<!-- Slide 6: Conclusion (Unique Design) -->
+<div class="slide-container text-white accent-bg flex items-center justify-center">
+    <div class="max-w-4xl text-center">
+        <i class="fas fa-infinity text-6xl text-white opacity-80 mb-6"></i>
+        <h2 class="text-white text-5xl font-extrabold mb-4">Conclusion: Beyond Parity</h2>
+        <p class="text-2xl text-teal-100 font-light mb-10">
+            Achieving gender equity is not about balancing numbers; it's about redesigning a system where individual potential, regardless of gender identity, is the only limiting factor.
+        </p>
+        <div class="grid grid-cols-3 gap-8 mt-12">
+            <div class="p-4 bg-teal-600 rounded-lg shadow-xl">
+                <p class="text-4xl font-extrabold">01</p>
+                <p class="text-sm font-semibold mt-1">Deconstruct Roles</p>
+            </div>
+            <div class="p-4 bg-teal-600 rounded-lg shadow-xl">
+                <p class="text-4xl font-extrabold">02</p>
+                <p class="text-sm font-semibold mt-1">Demand Visibility</p>
+            </div>
+            <div class="p-4 bg-teal-600 rounded-lg shadow-xl">
+                <p class="text-4xl font-extrabold">03</p>
+                <p class="text-sm font-semibold mt-1">Commit to Equity</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 7: Thank You/CTA -->
+<div class="slide-container flex items-center justify-center text-center">
+    <div>
+        <h2 class="text-6xl accent-text">Thank You</h2>
+        <p class="text-2xl text-slate-500 mt-4">Questions are the first step to change.</p>
+        <div class="mt-8 flex justify-center space-x-6 text-3xl text-slate-400">
+            <i class="fas fa-chart-line"></i>
+            <i class="fas fa-users-line"></i>
+            <i class="fas fa-lightbulb"></i>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
